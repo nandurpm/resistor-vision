@@ -14,7 +14,7 @@
 
 ## Local Linux and Windows use
 
-Install **Node.js 22+** and pnpm. This is a portable local application, not a hosted service or native installer, and has no public website URL.
+Install **Node.js 22+** and pnpm. This is a portable local application, not a hosted service or native installer, and has a separate hosted synthetic demo.
 
 | Task | Linux / macOS shell | Windows PowerShell or Command Prompt |
 |---|---|---|
@@ -42,7 +42,7 @@ MIT.
 
 ## Live Render Demo
 
-A responsive, synthetic/demo report is available at [https://resistor-vision-artu.onrender.com](https://resistor-vision-artu.onrender.com). The hosted view is read-only and preserves the repository's documented local-first boundaries.
+A responsive, synthetic/demo report is available at [https://resistor-vision-artu.onrender.com](https://resistor-vision-artu.onrender.com). The hosted view generates only its default synthetic calculator in memory and never reads existing report directories. It preserves the repository's documented local-first boundaries.
 
 <!-- render-live-url:https://resistor-vision-artu.onrender.com -->
 
